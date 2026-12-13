@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1020">
+  <title>مساعد البرمجة المحلي</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <main class="app-shell">
+    <aside class="sidebar">
+      <div>
+        <div class="brand">
+          <span class="brand-mark">&lt;/&gt;</span>
+          <div>
+            <h1>مساعد البرمجة</h1>
+            <p>يعمل على جهازك</p>
+          </div>
+        </div>
+        <button id="newChat" class="new-chat">محادثة جديدة</button>
+      </div>
+      <div class="status-card">
+        <span id="statusDot" class="status-dot"></span>
+        <div>
+          <strong id="statusText">جارٍ الاتصال...</strong>
+          <small id="modelText">Qwen2.5-Coder 0.5B</small>
+        </div>
+      </div>
+    </aside>
+
+    <section class="chat-panel">
+      <header class="chat-header">
+        <div>
+          <h2>المساعد المحلي</h2>
+          <p>كود، شرح، وتصحيح أخطاء</p>
+        </div>
+        <button id="clearChat" class="icon-button" title="مسح المحادثة">مسح</button>
+      </header>
+
+      <div id="messages" class="messages" aria-live="polite">
+        <article class="message assistant">
+          <div class="avatar">AI</div>
+          <div class="bubble">مرحبًا! أنا مساعد برمجة يعمل على جهازك. اكتب سؤالك أو الصق الكود الذي تريد مراجعته.</div>
+        </article>
+      </div>
+
+      <form id="chatForm" class="composer">
+        <textarea id="prompt" rows="1" placeholder="اكتب رسالتك..." required></textarea>
+        <button id="sendButton" type="submit" aria-label="إرسال">إرسال</button>
+      </form>
+      <p class="disclaimer">الموديل يعمل محليًا وقد تكون الإجابات غير دقيقة دائمًا.</p>
+    </section>
+  </main>
+
+  <script src="./app.js"></script>
+</body>
+</html>
